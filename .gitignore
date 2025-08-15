@@ -1,0 +1,5 @@
+flake.lock
+.cache/
+.local/
+.direnv/
+.config/nvim/lazy-lock.json
